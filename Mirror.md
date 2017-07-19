@@ -27,6 +27,23 @@ You'll get this items when you first join the world. When you hold it in your ha
 ### mining tool
 This is the first mining tool you get. It can only mine weak minerals
 
+### titanium ingot
+![recipe](https://rster2002.github.io/f/crafting%20recipies/titanium%20ungot.PNG)
+This item is used in crafting.
+
+
 ## buildings
 ### core
 This is the center of your base. Here you can get [oxygen](#oxygen) and replenisch [power](#power) if there is power inside the core
+
+### solar pannel
+![recipe](https://rster2002.github.io/f/crafting%20recipies/solar%20pannel.PNG)
+This building generates power during day time.
+
+### battery
+![recipe](https://rster2002.github.io/f/crafting%20recipies/battery.PNG)
+Used to store power that the core can't store.
+
+### storage
+![recipe](https://rster2002.github.io/f/crafting%20recipies/storage.PNG)
+Used to place materials on.
