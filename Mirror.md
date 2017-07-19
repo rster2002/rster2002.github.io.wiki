@@ -5,7 +5,7 @@ Mirror is a minecraft map for 1.12 where you survival in a world where nothing i
 ## table of contents
 * [installation](#installation)
 * [starting](#starting)
-* [currencies](#currencies)
+* [units](#units)
 * [items](#items)
 * [buildings](#buildings)
 
@@ -17,7 +17,7 @@ Now just drag the `mirror` folder inside saves.
 ## Starting
 When you first join the world you'll be given some items. You'll get a [core](#core), a [generator](#generator), a [constructor](#constructor) and 9 times a [foundament](#foundament). You also get a [mining tool](#mining-tool) and a [monitor](#monitor).
 
-## currencies
+## units
 ### oxygen
 You'll need oxygen to breath and survive. If you run out of oxygen you begin to take damage. Your consumption will go faster when you run out of [power](#power). To get oxygen you can stand inside a radius of 6 blocks of your core.
 
@@ -54,4 +54,4 @@ Used to place materials on.
 
 ### tesla
 ![recipe](https://rster2002.github.io/f/crafting%20recipies/tesla.PNG)
-Used to harm mobs in its radius.
+Used to harm mobs in its radius. When it shoots it uses 1 unit of power per mob.
