@@ -4,6 +4,10 @@ Mirror is a minecraft map for 1.12 where you survival in a world where nothing i
 
 ## table of contents
 * [installation](#installation)
+* [starting](#starting)
+* [currencies](#currencies)
+* [items](#items)
+* [buildings](#buildings)
 
 ## installation
 To install mirror, you need to have acces to the world files. If you are in singleplayer you can find your saves in %appdata%/.minecraft/saves (try win + r). If there is no folder called .minecraft in appdata you may have changed its location, then you know where it is. If you are hosting a multiplayer server than you should look for a world folder in the root of your server.
