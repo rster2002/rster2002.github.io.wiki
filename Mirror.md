@@ -51,3 +51,7 @@ Used to store power that the core can't store.
 ### storage
 ![recipe](https://rster2002.github.io/f/crafting%20recipies/storage.PNG)
 Used to place materials on.
+
+### tesla
+![recipe](https://rster2002.github.io/f/crafting%20recipies/tesla.PNG)
+Used to harm mobs in its radius.
