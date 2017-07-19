@@ -5,6 +5,7 @@ Mirror is a minecraft map for 1.12 where you survival in a world where nothing i
 ## table of contents
 * [installation](#installation)
 * [starting](#starting)
+* [biomes](#biomes)
 * [units](#units)
 * [items](#items)
 * [buildings](#buildings)
@@ -16,6 +17,27 @@ Now just drag the `mirror` folder inside saves.
 
 ## Starting
 When you first join the world you'll be given some items. You'll get a [core](#core), a [generator](#generator), a [constructor](#constructor) and 9 times a [foundament](#foundament). You also get a [mining tool](#mining-tool) and a [monitor](#monitor).
+
+## biomes
+There are different biomes in mirror.
+### default
+The default biome is the most common biome in the world.
+* 50% organic fiber
+* 20% compressed organic fiber
+* 7% ?
+* 5% Titanium
+* 3% copper
+* 2% Iron
+* <1% Silicone
+* <1% Nickel
+* <1% Plutonium
+
+### forest
+In this biome there is a chance of generating a Silicone spike
+* 50% compressed organic fiber
+* 20% Silicone spike
+* 20% titanium
+* 10% copper
 
 ## units
 ### oxygen
