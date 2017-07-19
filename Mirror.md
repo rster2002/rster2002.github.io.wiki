@@ -60,7 +60,7 @@ This item is used in crafting.
 
 ## buildings
 ### core
-This is the center of your base. Here you can get [oxygen](#oxygen) and replenisch [power](#power) if there is power inside the core
+This is the center of your base. Here you can get [oxygen](#oxygen) and replenish [power](#power) if there is power inside the core
 
 ### solar pannel
 ![recipe](https://rster2002.github.io/f/crafting%20recipies/solar%20pannel.PNG)
