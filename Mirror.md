@@ -52,23 +52,40 @@ Power is used in buildings, but the player also needs it to generate terain and 
 ## materials
 
 ### Organic Fiber
-![recipe](https://rster2002.github.io/f/crafting%20recipies/materials/organic_fiber.PNG)
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/organic_fiber.PNG)
 
 Organic Fiber is the most commen found material in mirror.
 
 ### Compressed Organic Fiber
 
-![recipe](https://rster2002.github.io/f/crafting%20recipies/materials/conpressed_organic_fiber.PNG)
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/conpressed_organic_fiber.PNG)
 
 Mainly used to power the [generator](#generator)
 
-![recipe](https://rster2002.github.io/f/crafting%20recipies/materials/tin.PNG)
+### tin
 
-Tin
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/tin.PNG)
 
-![recipe](https://rster2002.github.io/f/crafting%20recipies/materials/titanium.PNG)
+Used in crafting. Can be found in almost every [biome](#biomes).
 
-Titanium
+### titanium
+
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/titanium.PNG)
+
+Used to make foundations and other stuff.
+
+### plutonium
+
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/plutonium.PNG)
+
+Used to power a nuclear reactor.
+
+### silicone
+
+![material](https://rster2002.github.io/f/crafting%20recipies/materials/silicone.PNG)
+
+Used to craft [solar pannel](#solar-pannel)
+
 
 ## items
 ### monitor
@@ -86,6 +103,11 @@ This item is used for crafting.
 ## buildings
 ### core
 This is the center of your base. Here you can get [oxygen](#oxygen) and replenish [power](#power) if there is power inside the core
+
+### foundation
+![recipe](https://rster2002.github.io/f/crafting%20recipies/foundation.PNG)
+
+Needed to place buildings on.
 
 ### generator
 Used to generate power using [Compressed Organic Fiber](#compressed-organic-fiber)
