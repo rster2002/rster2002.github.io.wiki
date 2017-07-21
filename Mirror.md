@@ -55,6 +55,7 @@ This is the first mining tool you get. It can only mine weak minerals
 
 ### titanium ingot
 ![recipe](https://rster2002.github.io/f/crafting%20recipies/titanium%20ungot.PNG)
+
 This item is used for crafting.
 
 
