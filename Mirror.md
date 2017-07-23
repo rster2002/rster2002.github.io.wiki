@@ -19,7 +19,7 @@ Now just drag the `mirror` folder inside saves.
 If you want to install mirror inside a existing world, make sure it is at least 10 blocks heigh and the whole world is made of barrier blocks. You can generate such world by making a super flat world and using this preset: `3;10*minecraft:barrier;2;`. Once you have a world ready download the data pack from here and place it inside your world folder. When thats done type `/reload` in your world to load the assets for mirror. Then go to your spawnchunks and type `/function mirror:setup/crafting` to place the command blocks used for crafting inside your world. Then type `/function mirror:setup` and the game will begin.
 
 ## Starting
-When you first join the world you'll be given some items. You'll get a [core](#core), a [generator](#generator), a [constructor](#constructor) and 9 times a [foundament](#foundament). You also get a [mining tool](#mining-tool) and a [monitor](#monitor).
+When you first join the world you'll be given some items. You'll get a [core](#core), a [generator](#generator), a [constructor](#constructor) and 9 times a [foundation](#foundation). You also get a [mining tool](#mining-tool) and a [monitor](#monitor).
 
 ## biomes
 There are different biomes in mirror.
