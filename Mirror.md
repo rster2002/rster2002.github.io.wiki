@@ -27,7 +27,7 @@ There are different biomes in mirror.
 The default biome is the most common biome in the world.
 * 50% organic fiber
 * 20% compressed organic fiber
-* 7% ?
+* 7% Aluminumoxide
 * 5% [Titanium](#titanium)
 * 3% copper
 * 2% Iron
@@ -41,6 +41,16 @@ In this biome there is a chance of generating a Silicone spike
 * 20% Silicone spike
 * 20% titanium
 * 10% copper
+
+### mountains
+* 50% stone
+* 30% tin
+* 12% titanium
+* 3% copper
+* 2% lead
+* <1% silicone
+* <1% plutonium
+* <1% dark matter
 
 ## units
 ### oxygen
@@ -99,6 +109,15 @@ This is the first mining tool you get. It can only mine weak minerals
 
 This item is used for crafting.
 
+### anti matter
+![recipe](https://rster2002.github.io/f/crafting%20recipies/anti_matter.PNG) -> ![recipe](https://rster2002.github.io/f/crafting%20recipies/crafted/anti_matter.PNG)
+
+Used to craft the warp platform and warp cell.
+
+### warp cell
+![recipe](https://rster2002.github.io/f/crafting%20recipies/warp_cell.PNG) -> ![recipe](https://rster2002.github.io/f/crafting%20recipies/crafted/warp_cell.PNG)
+
+Used to travel at warp speed.
 
 ## buildings
 ### core
@@ -131,3 +150,8 @@ Used to place materials on.
 ![recipe](https://rster2002.github.io/f/crafting%20recipies/tesla.PNG)
 
 Used to harm mobs in its radius. When it shoots it uses 1 unit of power per mob.
+
+### warp platform
+![recipe](https://rster2002.github.io/f/crafting%20recipies/warp_platform.PNG)
+
+Used to travel at warp speed.
