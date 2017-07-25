@@ -45,7 +45,8 @@ In this biome there is a chance of generating a Silicone spike
 ### mountains
 * 50% stone
 * 30% tin
-* 12% titanium
+* 7% dark matter
+* 5% titanium
 * 3% copper
 * 2% lead
 * <1% silicone
