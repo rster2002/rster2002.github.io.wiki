@@ -120,6 +120,10 @@ Used to craft the warp platform and warp cell.
 
 Used to travel at warp speed.
 
+### interstellar warp cell
+
+Used to travel at lightspeed to far locations.
+
 ## buildings
 ### core
 This is the center of your base. Here you can get [oxygen](#oxygen) and replenish [power](#power) if there is power inside the core
