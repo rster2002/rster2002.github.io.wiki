@@ -122,7 +122,7 @@ Used to travel at warp speed.
 
 ### interstellar warp cell
 
-Used to travel at lightspeed to far locations.
+Used to travel at lightspeed to far locations. These can't be crafted but can be bought at space stations.
 
 ## buildings
 ### core
