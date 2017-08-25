@@ -21,3 +21,7 @@ To obtain skulls in survival you'll need to download the custom loot tables from
 
 ### obtaining with commands
 You can also give yourself skulls by using commands. You need to be op and have cheats enabled in your world. You don't have to install anything else. To give yourself skulls, you type `/function skulls:give/<mob>`, replace mob with the mob you want the head of. If you don't know what mobs are available just press `tab` to see what skulls can be given.
+
+## skulls perks
+
+### 
