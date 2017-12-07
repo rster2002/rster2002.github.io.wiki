@@ -17,15 +17,4 @@ To use the notify function, you use `uijs.notify.open(options)`, where options i
 * `btnClose` (Boolan) Is if the notify should close when the action button is pressed (true by default).
 * `autoClose` (Number) Is the time in miliseconds after wich the notify automaticly closes. If not defined, notify will not auto close.
 
-example: `uijs.notify.open({
-   text: "Player 1 has joined your party",
-   btnText: "Kick",
-   btnAction: function(){
-      kickPlayer();
-      alert("Player has been kicked");
-   },
-   btnClose: true,
-   autoClose: 3000
-})`
-
 You can manualy close a notify by using: `uijs.notify.close()`.
