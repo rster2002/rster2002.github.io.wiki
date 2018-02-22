@@ -6,7 +6,7 @@ To use ui.js, you use the appendix `uijs`. For example, if you want to use notif
 
 # Functions
 ## Notify
-Notify lets you post a quick notification on the bottom of the users screen. This is handy for read-time actions such as when a player joins a game.
+Notify lets you post a quick notification on the bottom of the users screen. This is handy for quick notes that shouldn't interupt the user.
 
 ### Usage
 To use the notify function, you use `uijs.notify.open(options)`, where options is a obj with the options for the notify function. You can find de options below. You can't have more than one notify open at once, so when a notify is triggered while a other is still open, the first one will be closed.
