@@ -35,3 +35,4 @@ You can only have one box open at once
 * `true` (String : "True") Sets the text for the 'true' button.
 * `onFalse` (Function : uijs.box.close();) Sets a function for when the 'false' button is pressed.
 * `onTrue` (Function : uijs.box.close();) Sets a function for when the 'true' button is pressed.
+* `buttonsClose` (Boolan : true) If true it closes the box when either the 'false' or 'true' button is pressed.
