@@ -1,5 +1,5 @@
 # Installation
-Install ui.js on your website by placing this: `<script src="https://rster2002.github.io/api/ui.js">` in the head of your website.
+Install ui.js on your website by placing this: `<script src="https://rster2002.github.io/api/ui.js">` in the head of your website. This script need jQuery (`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>`)
 
 # Usage
 To use ui.js, you use the appendix `uijs`. For example, if you want to use notify, just type `uijs.notify.open()`. Some functions have sub-functions. You can find those below.
