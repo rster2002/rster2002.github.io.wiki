@@ -21,7 +21,7 @@ function awesomeFunction(<parameters>) {
 ### Variables and functions/methods naming
 Variable and function names are camelCase, meaning that if the variable consists of multiple words, the words are joined together and the second word is captialized. For example: `first name` becomes `firstName`.
 
-### Grouping similar keywords/commands
+### Spacing of keywords
 Variable decleration, console logs, that are stay on one line are grouped together (no white-space between them) like this:
 
 ```javascript
@@ -30,5 +30,53 @@ var j = 20;
 var k = 30;
 
 console.log(i);
+console.log(j);
+console.log(k);
+```
+
+Keywords/command that consists of multiple lines, have a margin of one white line, like to:
+```javascript
 console.log(i);
+console.log(j);
+console.log(k);
+
+function someFunction() {
+    // Body
+}
+```
+
+There are never 2 white lines after each other:
+```javascript
+console.log(i);
+console.log(j);
+console.log(k);
+
+
+function someFunction() {
+    // Body
+}
+```
+The example above is very, very wrong.
+
+If statements have a margin of 1 white line, exept when the lines above and below are body definers:
+```javascript
+console.log(i);
+console.log(j);
+console.log(k);
+
+if (k > i) {
+    if (k > j) {
+        // Body
+    }
+}
+```
+
+One line definitions using curly braces, like arrays in C#, have 1 space padding on either side. One line definitions using square braces don't have any padding. Arrays that are defined, follow the following pattern: `<value>,<space>`
+
+```C#
+int[] numbers = { 1, 2, 3 };
+```
+
+```javascript
+var numbers = [1, 2, 3];
 ```
