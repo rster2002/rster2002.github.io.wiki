@@ -1,4 +1,4 @@
-# Programming Language Stylesheet
+# Code stylesheet
 Using a stylesheet in programming can help keep you code consistend.
 
 ### Tabs, spaces line breaks etc
