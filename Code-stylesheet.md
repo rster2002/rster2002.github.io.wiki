@@ -1,6 +1,11 @@
 # Code stylesheet
 Using a stylesheet in programming can help keep you code consistend.
 
+* [Tabs, spaces line breaks etc](#Tabs-spaces-line-breaks-etc)
+* [Variables and functions/methods naming](#Variables-and-functionsmethods-naming)
+* [Spacing of keywords](#Spacing-of-keywords)
+* [String formatting](#string-formatting)
+
 ### Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
 ```javascript
