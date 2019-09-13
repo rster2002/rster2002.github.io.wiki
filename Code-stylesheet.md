@@ -80,3 +80,22 @@ int[] numbers = { 1, 2, 3 };
 ```javascript
 var numbers = [1, 2, 3];
 ```
+
+### String formatting
+Strings are formatted by default using template literals (if available)
+Javascript:
+```javascript
+var newString = `Hello ${name}, you are ${age} years old.`;
+```
+
+C#:
+```C#
+string newString = $"Hello {name}, you are ${age} years old."
+```
+
+When you have to do some operations on the variables (like converting to sting) use the Composite formatting:
+
+C#:
+```C#
+Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
+```
