@@ -3,4 +3,4 @@
 
 # Standardization
 * [CSS Style](CSS-Stylesheet)
-* [General Code Style](Code-stylesheet)
+* [Standard Code Style](Code-stylesheet)
