@@ -1,2 +1,6 @@
 # menu
-[home page](home)
+* [Home Page](home)
+
+# Standardization
+* [CSS Style](CSS-Stylesheet)
+* [General Code Style](Code-stylesheet)
