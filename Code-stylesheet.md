@@ -5,6 +5,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [Variables and functions/methods naming](#Variables-and-functionsmethods-naming)
 * [Spacing of keywords](#Spacing-of-keywords)
 * [String formatting](#string-formatting)
+* [Working with variables](#working-with-variables)
 
 ### Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
@@ -103,4 +104,32 @@ When you have to do some operations on the variables (like converting to sting) 
 C#:
 ```C#
 Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
+```
+
+# Working with variables
+Operations like adding, subtracting etc have different way's of doing that operation.
+
+## Mutating
+### Change by one
+When incrementing or decrementing an variable by one, the `++` or `--` operator should be used on the right side of the variable.
+```C#
+int i = 10;
+int j = 12;
+
+i++;
+j--;
+```
+
+### Math operations
+When mutating a variable using simple math operation's, it should be done by using some simular operation like:
+```C#
+int i = 10;
+int j = 10;
+int k = 10;
+int l = 10;
+
+i += 2;
+j -= 2;
+k *= 2;
+l /= 2;
 ```
