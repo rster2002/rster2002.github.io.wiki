@@ -64,6 +64,20 @@ function someFunction() {
 ```
 The example above is very, very wrong.
 
+Comment's need to be added as part of a group. Comments should not have a empty line both above and below it.
+```javascript
+// Comment for the group with the console.log's
+console.log(i);
+console.log(j);
+console.log(k);
+
+// Comment for this function
+function someFunction() {
+    // Body comment
+    console.log("Hey Hi Hello");
+}
+```
+
 If statements have a margin of 1 white line, exept when the lines above and below are body definers:
 ```javascript
 console.log(i);
