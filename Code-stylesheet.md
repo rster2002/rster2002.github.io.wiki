@@ -123,6 +123,16 @@ Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
 # Working with variables
 Operations like adding, subtracting etc have different way's of doing that operation.
 
+## Creation
+When creating variables, when possible, it should be declared in the same scope it will be used in. If a variable may never be mutated, there should be a default value. If it's impossible for a variable to be called without an operation before it, it can be unassigned.
+
+```c#
+// In this case, we assign 'input' later, and will never be used before it's assigned a value.
+// Sum may be used without ever being mutated, so it needs a default value.
+int input;
+int sum = 0;
+```
+
 ## Mutating
 ### Change by one
 When incrementing or decrementing an variable by one, the `++` or `--` operator should be used on the right side of the variable.
