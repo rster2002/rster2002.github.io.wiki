@@ -40,6 +40,14 @@ console.log(j);
 console.log(k);
 ```
 
+Even though in the folling example the keywords are not the same, or the lines don't do the same thing. They are still grouped because it can be can be viewed as one operation.
+
+```javascript
+// Grouped because console.log is a one-time operation within the context of the calculation of 'i'
+var i = 1 + 10;
+console.log(i);
+```
+
 Keywords/command that consists of multiple lines, have a margin of one white line, like to:
 ```javascript
 console.log(i);
