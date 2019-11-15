@@ -13,5 +13,18 @@ There are now two types of releases using this system: open and closed. Open rel
 ### 'Capital' versions
 Capital versions is when there is a drastic change in the architecture of your application. This usually only indicated that the new version uses a whole new API (check [APIs](#apis)). There should intentionally be very rare occasions. In your version code it should look something like: `vC14.8` or `vH9.4`. If you ever run out of letters (aka you need a capital version after `vZX.X`) you should add a new character like so: `vAA8.6` (note that a closed version would look something like `vaa8.6`)
 
+## Changelog
+It's crucial to keep track of what changed and what was added and so on. A changelog contains a list of things that happened in that version which are all grouped using different symbols to differentiate different changes:
+
+| Symbol | Meaning |
+| :-: | :- |
+| + | Addition like a new feature or new block of code. You also use this symbol to indicate starting on a feature |
+| - | Deletion: any time something was removed |
+| ~ | This indicates a change, anything that works differently in this version |
+| * | Bug fix. Maybe the most important one of the all. Instead of stating it as a change, it has it's own symbol |
+| ? | Indicates changes that have to (visual) impact like performance upgrades, or some refractoring of some code | 
+
+When creating the changelog, the items in the list should preferably be in the same order as in the table above: addiotions, deletions, changes, bugfixes, internal changes.
+
 ## APIs
-This is an optional ruleset when you have an application that talks to an API. Because changes in the API are backwards compatible (most of the time) it's often not necessary to track the used API version. But if you do want to track the API, you should add a comma followed by the server version. This version could be in any format you like, even this one. Keep in mind to only track the minimum version of the API for that version to work. A couple of examples are: `va8.2,1.0.3` `vI6.17,vA3.7` etc.
+This is an optional rule-set when you have an application that talks to an API. Because changes in the API are backwards compatible (most of the time) it's often not necessary to track the used API version. But if you do want to track the API, you should add a comma followed by the server version. This version could be in any format you like, even this one. Keep in mind to only track the minimum version of the API for that version to work. A couple of examples are: `va8.2,1.0.3` `vI6.17,vA3.7` etc.
