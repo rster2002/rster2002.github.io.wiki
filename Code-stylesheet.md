@@ -134,7 +134,7 @@ Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
 # Working with variables
 Operations like adding, subtracting etc have different way's of doing that operation.
 
-## Creation
+## Declaration
 When creating variables, when possible, it should be declared in the same scope it will be used in. If a variable may never be mutated, there should be a default value. If it's impossible for a variable to be called without an operation before it, it can be unassigned.
 
 ```cs
