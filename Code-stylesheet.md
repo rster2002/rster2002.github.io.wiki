@@ -25,7 +25,9 @@ function awesomeFunction(<parameters>) {
 ```
 
 ### Variables and functions/methods naming
-Variable and function names are camelCase, meaning that if the variable consists of multiple words, the words are joined together and the second word is captialized. For example: `first name` becomes `firstName`.
+Variable, property, method, and function names are camelcase, meaning that if the variable consists of multiple words, the words are joined together and the second word is capitalized. For example: `first name` becomes `firstName`.
+
+Classes, enums, and structs use PascalCase for their names. So `first name` becomes `FirstName`.
 
 ### Spacing of keywords
 Variable decleration, console logs, that are stay on one line are grouped together (no white-space between them) like this:
