@@ -6,7 +6,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [Spacing of keywords](#Spacing-of-keywords)
 * [String formatting](#string-formatting)
 * [Working with variables](#working-with-variables)
-* [Parameters and Arguments](#parameters-and-arguments)
+* [Functions and Methods](#functions-and-methods)
 
 ### Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
@@ -186,7 +186,8 @@ k *= 2;
 l /= 2;
 ```
 
-## Parameters and Arguments
+## Functions and Methods
+### Parameters and Arguments
 When calling a function or method while parsing multiple arguments, when possible, use named arguments.
 ```cs
 void hello(string oneParameter) {
