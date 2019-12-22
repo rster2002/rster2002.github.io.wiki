@@ -6,6 +6,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [Spacing of keywords](#Spacing-of-keywords)
 * [String formatting](#string-formatting)
 * [Working with variables](#working-with-variables)
+* [Parameters and Arguments](#parameters-and-arguments)
 
 ### Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
@@ -103,7 +104,7 @@ if (k > i) {
 
 One line definitions using curly braces, like arrays in C#, have 1 space padding on either side. One line definitions using square braces don't have any padding. Arrays that are defined, follow the following pattern: `<value>,<space>`
 
-```C#
+```cs
 int[] numbers = { 1, 2, 3 };
 ```
 
@@ -119,14 +120,14 @@ var newString = `Hello ${name}, you are ${age} years old.`;
 ```
 
 C#:
-```C#
+```cs
 string newString = $"Hello {name}, you are ${age} years old."
 ```
 
 When you have to do some operations on the variables (like converting to sting) use the Composite formatting:
 
 C#:
-```C#
+```cs
 Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
 ```
 
@@ -136,17 +137,34 @@ Operations like adding, subtracting etc have different way's of doing that opera
 ## Creation
 When creating variables, when possible, it should be declared in the same scope it will be used in. If a variable may never be mutated, there should be a default value. If it's impossible for a variable to be called without an operation before it, it can be unassigned.
 
-```c#
+```cs
 // In this case, we assign 'input' later, and will never be used before it's assigned a value.
 // Sum may be used without ever being mutated, so it needs a default value.
 int input;
 int sum = 0;
 ```
 
+Variables should be declared in it's 'minimum' block. Aka the highest block possible. Take the following example:
+
+```cs
+void checkInput(string input) {
+    bool inputValid = input.Length > 5 && input.Length <= 10;
+
+    if (inputValid) {
+        int inputLength = input.Length;
+        Console.WriteLine("Valid Input of {0}", inputLength);
+    } else {
+        Console.WriteLine("Invalid Input");
+    }
+}
+```
+
+In this example, we declare `inputLength` inside of the if-block, because we don't need it outside of it. This makes it clear where a variable is used.
+
 ## Mutating
 ### Change by one
 When incrementing or decrementing an variable by one, the `++` or `--` operator should be used on the right side of the variable.
-```C#
+```cs
 int i = 10;
 int j = 12;
 
@@ -156,7 +174,7 @@ j--;
 
 ### Math operations
 When mutating a variable using simple math operation's, it should be done by using some simular operation like:
-```C#
+```cs
 int i = 10;
 int j = 10;
 int k = 10;
@@ -166,4 +184,22 @@ i += 2;
 j -= 2;
 k *= 2;
 l /= 2;
+```
+
+## Parameters and Arguments
+When calling a function or method while parsing multiple arguments, when possible, use named arguments.
+```cs
+void hello(string oneParameter) {
+    return $"Hello {oneParameter}";
+}
+
+void greet(string parameter1, string parameter2) {
+    return $"Hello {parameter1} and {parameter2}";
+}
+
+// `hello` only needs one argument, so no named arguments are required.
+hello("world");
+
+// `greet` required two arguments, so we name the arguments.
+greet(parameter1: "world", parameter2: "moon");
 ```
