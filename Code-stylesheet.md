@@ -187,6 +187,18 @@ l /= 2;
 ```
 
 ## Functions and Methods
+### One-action function
+One-action functions are function that are usually used to parse one argument to another function, usually with some default arguments. When you declare such one-action function, when possible, use the arrow syntax.
+
+```js
+function greet(prefix, person) {
+     Console.log(`${prefix} ${person}`);
+}
+
+const sayHello = person => greet("Hello", person);
+const sayHi = person => greet("Hi", person);
+```
+
 ### Parameters and Arguments
 When calling a function or method while parsing multiple arguments, when possible, use named arguments.
 ```cs
