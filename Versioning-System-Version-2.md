@@ -22,7 +22,7 @@ It's crucial to keep track of what changed and what was added and so on. A chang
 | - | Deletion: any time something was removed |
 | ~ | This indicates a change, anything that works differently in this version |
 | * | Bug fix. Maybe the most important one of the all. Instead of stating it as a change, it has it's own symbol |
-| ? | Indicates changes that have to (visual) impact like performance upgrades, or some refractoring of some code | 
+| ? | Indicates changes that have no visual impact. Things like performance upgrades, or some refractoring of some code | 
 
 When creating the changelog, the items in the list should preferably be in the same order as in the table above: addiotions, deletions, changes, bugfixes, internal changes.
 
