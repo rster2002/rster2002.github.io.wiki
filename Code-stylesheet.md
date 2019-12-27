@@ -8,7 +8,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [Working with variables](#working-with-variables)
 * [Functions and Methods](#functions-and-methods)
 
-### Tabs, spaces line breaks etc
+## Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
 ```javascript
 if (<statement>) {
@@ -25,12 +25,12 @@ function awesomeFunction(<parameters>) {
 }
 ```
 
-### Variables and functions/methods naming
+## Variables and functions/methods naming
 Variable, property, method, and function names are camelcase, meaning that if the variable consists of multiple words, the words are joined together and the second word is capitalized. For example: `first name` becomes `firstName`.
 
 Classes, enums, and structs use PascalCase for their names. So `first name` becomes `FirstName`.
 
-### Spacing of keywords
+## Spacing of keywords
 Variable decleration, console logs, that are stay on one line are grouped together (no white-space between them) like this:
 
 ```javascript
@@ -112,7 +112,7 @@ int[] numbers = { 1, 2, 3 };
 var numbers = [1, 2, 3];
 ```
 
-### String formatting
+## String formatting
 Strings are formatted by default using template literals (if available)
 Javascript:
 ```javascript
@@ -131,10 +131,10 @@ C#:
 Console.WriteLine("Hello {0}, you are ${1} years old.", name, age.ToString());
 ```
 
-# Working with variables
+## Working with variables
 Operations like adding, subtracting etc have different way's of doing that operation.
 
-## Declaration
+### Declaration
 When creating variables, when possible, it should be declared in the same scope it will be used in. If a variable may never be mutated, there should be a default value. If it's impossible for a variable to be called without an operation before it, it can be unassigned.
 
 ```cs
@@ -161,8 +161,8 @@ void checkInput(string input) {
 
 In this example, we declare `inputLength` inside of the if-block, because we don't need it outside of it. This makes it clear where a variable is used.
 
-## Mutating
-### Change by one
+### Mutating
+#### Change by one
 When incrementing or decrementing an variable by one, the `++` or `--` operator should be used on the right side of the variable.
 ```cs
 int i = 10;
@@ -172,7 +172,7 @@ i++;
 j--;
 ```
 
-### Math operations
+#### Math operations
 When mutating a variable using simple math operation's, it should be done by using some simular operation like:
 ```cs
 int i = 10;
@@ -198,6 +198,8 @@ function greet(prefix, person) {
 const sayHello = person => greet("Hello", person);
 const sayHi = person => greet("Hi", person);
 ```
+> ###### Sidenote
+> This rule can be overwriten by [Functions and Methods > Arrangement](#arrangement)
 
 ### Parameters and Arguments
 When calling a function or method while parsing multiple arguments, when possible, use named arguments.
@@ -216,3 +218,24 @@ hello("world");
 // `greet` required two arguments, so we name the arguments.
 greet(parameter1: "world", parameter2: "moon");
 ```
+
+### Arrangement
+When possible, methods and functions should be arranged so that when reading a file from top to bottom, functions that call other functions should be defined underneath that function:
+
+```js
+function greetName(name) {
+    if (isValidString(name)) {
+        greet(name);
+    }
+}
+
+function isValidString(string) {
+    return string.lenght > 0;
+}
+
+function greet(name) {
+    console.log(`Hello, ${name}!`);
+}
+```
+> ###### Sidenote
+> You can see that we don't use the arrow syntax for `isInvalidString` here even though it should be used. In this case however, this rule gets priority over the rule found at [Functions and Methods > One-action function](#one-action-function).
