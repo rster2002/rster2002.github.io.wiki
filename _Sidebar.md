@@ -1,4 +1,4 @@
-# menu
+# Menu
 * [Home Page](home)
 
 # Standardization
