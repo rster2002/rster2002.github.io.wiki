@@ -253,12 +253,15 @@ You should try to keep to the following order when importing:
 | Functions | `import serverCall from "./serverCall.js"` |
 
 ### Importing multiple
-When importing multiple functions/variables from a file, put the imports on separate lines:
+When importing a lot of functions/variables from a file, put the imports on separate lines:
 
 ```js
 import {
     Card,
     NavBar,
-    NavButton
+    NavButton,
+    ...
 } from "./components.js";
 ```
+> ###### Sidenote
+> Whenever your import exceeds 60 characters on that line, you should use this rule.
