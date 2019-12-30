@@ -7,6 +7,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [String formatting](#string-formatting)
 * [Working with variables](#working-with-variables)
 * [Functions and Methods](#functions-and-methods)
+* [Importing](#importing)
 
 ## Tabs, spaces line breaks etc
 Tab indents are equal to 4 spaces. When using functions or if statements in a language that uses brackets to define it's body, the opening brace is on the same line. When using an if statement, the statement and if keyword are seperated by one space. Example:
@@ -239,3 +240,25 @@ function greet(name) {
 ```
 > ###### Sidenote
 > You can see that we don't use the arrow syntax for `isInvalidString` here even though it should be used. In this case however, this rule gets priority over the rule found at [Functions and Methods > One-action function](#one-action-function).
+
+## Importing
+### Importing order
+You should try to keep to the following order when importing:
+
+| Data type | Example |
+| :- | :- |
+| Libraries/frameworks | `import vueChannel from "vue-channel"` / `import express from "express";` |
+| Components/Classes | `import { Card, NavBar } from "./components.js";` |
+| Data (variables, consts, static data) | `import { baseEndpoint } from "./config.js";` / `import gameCards from "./gameCards.json";` |
+| Functions | `import serverCall from "./serverCall.js"` |
+
+### Importing multiple
+When importing multiple functions/variables from a file, put the imports on separate lines:
+
+```js
+import {
+    Card,
+    NavBar,
+    NavButton
+} from "./components.js";
+```
