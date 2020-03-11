@@ -46,7 +46,7 @@ class User {
 }
 ```
 
-Backing fields have 'internal' in front of it to indicate it's a backing field.
+Backing fields have 'internal' in front of it to indicate it's a backing field. This makes sure that property names don't collide with class names. For example: if you have a class that holds a user, using the class naming rules the user class would be 'User', because of this we can't name out property using pascal case.
 
 ## Spacing of keywords
 Variable decleration, console logs, that are stay on one line are grouped together (no white-space between them) like this:
