@@ -91,7 +91,7 @@ function someFunction() {
     // Body
 }
 ```
-The example above is very, very wrong.
+**The example above is very, very wrong.**
 
 Comment's need to be added as part of a group. Comments should not have a empty line both above and below it.
 ```javascript
