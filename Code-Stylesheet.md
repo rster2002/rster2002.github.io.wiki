@@ -31,6 +31,23 @@ Variable, property, method, and function names are camelcase, meaning that if th
 
 Classes, enums, and structs use PascalCase for their names. So `first name` becomes `FirstName`.
 
+```cs
+class User {
+    private string internalName;
+    public string name { get { return internalName } set { internalName = value } };
+
+    public User(string name) {
+        internalName = name;
+    }
+
+    public void setNewName(string name) {
+        internalName = name;
+    }
+}
+```
+
+Backing fields have 'internal' in front of it to indicate it's a backing field.
+
 ## Spacing of keywords
 Variable decleration, console logs, that are stay on one line are grouped together (no white-space between them) like this:
 
