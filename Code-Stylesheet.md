@@ -34,7 +34,7 @@ Classes, enums, and structs use PascalCase for their names. So `first name` beco
 ```cs
 class Ticket {
     private User internalUser;
-    public User user { get { return internalUser} set { internalUser = value } };
+    public User user { get { return internalUser } set { internalUser = value } };
 
     public Ticket(User user) {
         internalUser= user;
