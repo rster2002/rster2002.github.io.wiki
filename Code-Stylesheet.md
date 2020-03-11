@@ -32,16 +32,16 @@ Variable, property, method, and function names are camelcase, meaning that if th
 Classes, enums, and structs use PascalCase for their names. So `first name` becomes `FirstName`.
 
 ```cs
-class User {
-    private string internalName;
-    public string name { get { return internalName } set { internalName = value } };
+class Ticket {
+    private User internalUser;
+    public User user { get { return internalUser} set { internalUser = value } };
 
-    public User(string name) {
-        internalName = name;
+    public Ticket(User user) {
+        internalUser= user;
     }
 
-    public void setNewName(string name) {
-        internalName = name;
+    public void setNewUser(Useruser) {
+        internalUser= user;
     }
 }
 ```
