@@ -220,7 +220,7 @@ const isPerson = person => person.length > 0;
 ```
 
 ### Parameters and Arguments
-When calling a function or method while parsing multiple arguments, when possible, use named arguments.
+When calling a function or method with more than three parameters, use named parameters to help with readability.
 ```cs
 void hello(string oneParameter) {
     return $"Hello {oneParameter}";
@@ -230,11 +230,18 @@ void greet(string parameter1, string parameter2) {
     return $"Hello {parameter1} and {parameter2}";
 }
 
+void greet(string parameter1, string parameter2, string parameter3) {
+    return $"Hello {parameter1}, {parameter2} and {parameter3}";
+}
+
 // `hello` only needs one argument, so no named arguments are required.
 hello("world");
 
-// `greet` required two arguments, so we name the arguments.
-greet(parameter1: "world", parameter2: "moon");
+// `greet` required two arguments, so no named arguments are required.
+greet("world", "moon");
+
+// `greet` required three arguments, so arguments are required.
+greet(parameter1: "world", parameter2: "moon", parameter3: "sun");
 ```
 
 ### Arrangement
