@@ -206,7 +206,7 @@ l /= 2;
 
 ## Functions and Methods
 ### One-action function
-One-action functions are function that are usually used to parse one argument to another function, usually with some default arguments. When you declare such one-action function, when possible, use the arrow syntax.
+One-action functions are function that are usually used to parse one argument to another function, usually with some default arguments or when there is only a condition. When you declare such one-action function, when possible, use the arrow syntax.
 
 ```js
 function greet(prefix, person) {
@@ -215,9 +215,9 @@ function greet(prefix, person) {
 
 const sayHello = person => greet("Hello", person);
 const sayHi = person => greet("Hi", person);
+
+const isPerson person => person.length > 0;
 ```
-> ###### Sidenote
-> This rule can be overwriten by [Functions and Methods > Arrangement](#arrangement)
 
 ### Parameters and Arguments
 When calling a function or method while parsing multiple arguments, when possible, use named arguments.
@@ -255,8 +255,6 @@ function greet(name) {
     console.log(`Hello, ${name}!`);
 }
 ```
-> ###### Sidenote
-> You can see that we don't use the arrow syntax for `isInvalidString` here even though it should be used. In this case however, this rule gets priority over the rule found at [Functions and Methods > One-action function](#one-action-function).
 
 ## Importing
 ### Importing order
