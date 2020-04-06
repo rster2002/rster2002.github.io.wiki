@@ -216,7 +216,7 @@ function greet(prefix, person) {
 const sayHello = person => greet("Hello", person);
 const sayHi = person => greet("Hi", person);
 
-const isPerson person => person.length > 0;
+const isPerson = person => person.length > 0;
 ```
 
 ### Parameters and Arguments
