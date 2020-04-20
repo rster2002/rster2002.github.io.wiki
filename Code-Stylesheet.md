@@ -7,6 +7,7 @@ Using a stylesheet in programming can help keep you code consistend.
 * [String formatting](#string-formatting)
 * [Working with variables](#working-with-variables)
 * [Functions and Methods](#functions-and-methods)
+* [Classes and Objects](#classes-and-objects)
 * [Importing](#importing)
 
 ## Tabs, spaces line breaks etc
@@ -261,6 +262,31 @@ function isValidString(string) {
 function greet(name) {
     console.log(`Hello, ${name}!`);
 }
+```
+
+## Classes and Objects
+### Class with required values
+When a class needs certain values, these should be added in the constructor.
+
+```cs
+class Song {
+    public string title;
+    public string author;
+
+    public Song(string title, string author) {
+        this.title = title;
+        this.author = author;
+    }
+}
+```
+
+When creating an object from this class, use named arguments:
+
+```cs
+Song song = new Song(
+    title: "Thunder",
+    author: "Imagine Dragons"
+);
 ```
 
 ## Importing
