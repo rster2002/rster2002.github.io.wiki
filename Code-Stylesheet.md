@@ -207,7 +207,7 @@ l /= 2;
 
 ## Functions and Methods
 ### One-action function
-One-action functions are function that are usually used to parse one argument to another function, usually with some default arguments or when there is only a condition. When you declare such one-action function, when possible, use the arrow syntax.
+One-action functions are function that are usually used to parse one argument to another function, usually with some default arguments or when there is only a condition. When you declare such one-action function, when possible, use the arrow syntax. One-action functions should not however be used to assign values. You should still use a body instead.
 
 ```js
 function greet(prefix, person) {
@@ -221,28 +221,19 @@ const isPerson = person => person.length > 0;
 ```
 
 ### Parameters and Arguments
-When calling a function or method with more than three parameters, use named parameters to help with readability.
+Use named parameters when creating an object with required arguments. Sometimes it might also be beneficial to use named parameters when it helps readability.
 ```cs
-void hello(string oneParameter) {
-    return $"Hello {oneParameter}";
+public class Person {
+     public Person(string name, string surname, int age) {
+          // Some code
+     }
 }
 
-void greet(string parameter1, string parameter2) {
-    return $"Hello {parameter1} and {parameter2}";
-}
-
-void greet(string parameter1, string parameter2, string parameter3) {
-    return $"Hello {parameter1}, {parameter2} and {parameter3}";
-}
-
-// `hello` only needs one argument, so no named arguments are required.
-hello("world");
-
-// `greet` required two arguments, so no named arguments are required.
-greet("world", "moon");
-
-// `greet` required three arguments, so arguments are required.
-greet(parameter1: "world", parameter2: "moon", parameter3: "sun");
+Person person = new Person(
+     name: "Bilbo",
+     surname: "Baggins",
+     age: 50
+);
 ```
 
 ### Arrangement
